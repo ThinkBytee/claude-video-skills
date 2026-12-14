@@ -8,6 +8,7 @@ A collection of [Claude Agent Skills](https://docs.claude.com/en/docs/agents-and
 | [`motion-graphics-remotion`](skills/motion-graphics-remotion/SKILL.md) | Animated titles, lower thirds, kinetic type and templated videos in React with Remotion |
 | [`after-effects-expressions`](skills/after-effects-expressions/SKILL.md) | AE expressions (wiggle, loops, bounce, rigs) and ExtendScript automation |
 | [`captions-subtitles`](skills/captions-subtitles/SKILL.md) | Whisper transcription, SRT/VTT/ASS, burned-in and social-style word-by-word captions |
+| [`color-grading`](skills/color-grading/SKILL.md) | Log → Rec.709, white balance, LUTs (apply and create), HDR → SDR, looks, shot matching, scopes |
 | [`video-edit-planning`](skills/video-edit-planning/SKILL.md) | Briefs, edit decision lists, pacing, repurposing long videos, platform export specs |
 
 ## Install
