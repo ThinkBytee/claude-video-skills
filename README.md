@@ -15,14 +15,14 @@ A collection of [Claude Agent Skills](https://docs.claude.com/en/docs/agents-and
 ### Claude Code (as a plugin)
 
 ```bash
-/plugin marketplace add <your-github-username>/claude-video-skills
+/plugin marketplace add ThinkBytee/claude-video-skills
 /plugin install video-skills@claude-video-skills
 ```
 
 ### Claude Code (copy skills directly)
 
 ```bash
-git clone https://github.com/<your-github-username>/claude-video-skills.git
+git clone https://github.com/ThinkBytee/claude-video-skills.git
 cp -r claude-video-skills/skills/* ~/.claude/skills/
 ```
 
