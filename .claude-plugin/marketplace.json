@@ -1,0 +1,11 @@
+{
+  "name": "claude-video-skills",
+  "owner": { "name": "claude-video-skills" },
+  "plugins": [
+    {
+      "name": "video-skills",
+      "source": "./",
+      "description": "Skills for video editing, motion graphics, captions, and edit planning."
+    }
+  ]
+}

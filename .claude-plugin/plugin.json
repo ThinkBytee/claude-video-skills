@@ -1,0 +1,7 @@
+{
+  "name": "video-skills",
+  "version": "0.1.0",
+  "description": "Claude skills for video editing, motion graphics, captions, and edit planning.",
+  "keywords": ["video", "ffmpeg", "motion-graphics", "remotion", "after-effects", "subtitles"],
+  "license": "MIT"
+}
